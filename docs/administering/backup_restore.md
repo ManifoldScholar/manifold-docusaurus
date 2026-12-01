@@ -151,4 +151,4 @@ back to the appropriate bucket.
 ## More Information
 
 For complete documentation on the import command and other operational tasks, see the
-[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).

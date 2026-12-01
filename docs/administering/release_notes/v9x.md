@@ -127,7 +127,7 @@ At a high level, the upgrade involves three main steps. First, you'll
 [back up your existing v8 instance](https://manifoldscholar.github.io/manifold-docusaurus/docs/administering/backup_restore),
 which produces a tar archive containing your database dump and uploaded files. Second,
 you'll set up a new v9 deployment by cloning our
-[deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example), installing a few local
+[deploy template repository](https://github.com/ManifoldScholar/manifold-deploy), installing a few local
 dependencies (Ruby, Bundler, and Docker), and running an interactive configuration wizard that generates your deployment
 configuration and secrets. The wizard walks you through options for your server, domain, database, and storage backend.
 Third, you'll deploy Manifold to your server and import your v8 backup into the new instance. The import tool handles
@@ -146,13 +146,13 @@ filesystem, in a self-hosted SeaweedFS container, or in an external S3-compatibl
 all of these options, so you can choose the setup that best fits your budget and infrastructure.
 
 For detailed, step-by-step instructions, please see the
-[README in our deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example). It covers
+[README in our deploy template repository](https://github.com/ManifoldScholar/manifold-deploy). It covers
 everything from cloning the repository and running the configuration wizard to deploying, importing your v8 data,
 creating an admin user, and ongoing maintenance.
 
 This is a new deployment approach for Manifold, and we expect there may be bumps along the way as the community works
 through the migration. Our team is actively monitoring
-[issues on the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example/issues) as well
+[issues on the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy/issues) as well
 as messages in the `#installation` channel on the
 [Manifold community Slack](https://join.slack.com/t/manifold-community/shared_invite/zt-3u7lmti9w-AsT2O4XCoraN~3xvZ7PG7Q), so please don't hesitate to reach out if you run
 into problems. We're also available to assist groups directly with the upgrade process, for a fee, provided we can be
@@ -308,4 +308,4 @@ we've already finished for v10:
 
 We hope to release v10 sometime this summer. In the meantime, our work on v10 is in the `next` branch in the
 [ManifoldScholar/manifold Github Repository](https://github.com/ManifoldScholar/manifold). With the new deploy approach,
-you can access this work now by updating the submodule pointer in the [deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+you can access this work now by updating the submodule pointer in the [deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).
