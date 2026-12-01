@@ -52,4 +52,4 @@ notes.
 ## More Information
 
 For complete documentation on deployments, backups, troubleshooting, and other operational tasks, see the
-[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).

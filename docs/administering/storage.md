@@ -22,7 +22,7 @@ three storage areas:
 - **Tus** — temporary storage used by the TUS upload server for resumable uploads
 
 When you run `bin/deploy configure` in the
-[deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example), the wizard prompts you to
+[deploy template repository](https://github.com/ManifoldScholar/manifold-deploy), the wizard prompts you to
 choose a storage backend. There are three options: local filesystem, SeaweedFS, or an external S3-compatible service.
 
 ## Local Filesystem
@@ -98,4 +98,4 @@ from one storage backend to another without downtime. The process works as follo
 ## More Information
 
 For full details on storage configuration, including all available environment variables and troubleshooting tips, see
-the [README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+the [README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).

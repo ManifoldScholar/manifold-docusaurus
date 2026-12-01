@@ -11,10 +11,8 @@ These instructions are for Manifold v9 and later. We do not recommend installing
 ## Overview
 
 Starting with v9, Manifold is deployed using Docker containers orchestrated by [Kamal 2](https://kamal-deploy.org/).
-We provide a [deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example) that includes
-everything you need to configure and deploy Manifold to a server. The repository contains a git submodule pointing to
-the Manifold source code, scripts for generating Kamal configuration, and hooks that handle building Docker images and
-coordinating deploys.
+We provide a [deploy template repository](https://github.com/ManifoldScholar/manifold-deploy) that includes
+everything you need to configure and deploy Manifold to a server.
 
 ## Prerequisites
 
@@ -25,7 +23,7 @@ Before you begin, make sure you have the following:
   and ports 80 and 443 open to the internet.
 - **A domain name** (optional but recommended) with a DNS A record pointing to your server's IP address. Without a
   domain, the server is accessible via its IP address with SSL disabled.
-- **Ruby** (3.0 or newer) and **Bundler** installed on your local machine.
+- **Ruby** (3.2 or newer) and **Bundler** installed on your local machine.
 - **Docker** installed on your local machine.
 
 ## Installation
@@ -33,14 +31,13 @@ Before you begin, make sure you have the following:
 Clone the deploy template repository, install dependencies, and run the interactive configuration wizard:
 
 ```shell
-git clone --recurse-submodules https://github.com/ManifoldScholar/manifold-deploy-example.git
-cd manifold-deploy-example
+git clone https://github.com/ManifoldScholar/manifold-deploy.git manifold-deploy
+cd manifold-deploy
 bundle install
 bin/deploy configure
 ```
 
-The wizard will prompt you for your server IP, domain name, server architecture, and your preferred database and
-storage options. It generates your deployment configuration and secrets files.
+The wizard will ask about your server and how you want Manifold to run and will write the deployment config and secrets for your installation.
 
 Once configured, deploy Manifold to your server:
 
@@ -66,4 +63,4 @@ your domain and log in with these credentials.
 
 For complete documentation — including storage and database options, routine deployments, updating Manifold, importing
 v8 backups, and troubleshooting — see the
-[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).

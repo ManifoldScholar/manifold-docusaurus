@@ -100,4 +100,4 @@ kamal app exec -d production -r web "bin/rails runner 'puts Manifold::VERSION'"
 ## More Information
 
 For complete documentation on all available commands, environment variables, and troubleshooting, see the
-[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy-example).
+[README in the deploy template repository](https://github.com/ManifoldScholar/manifold-deploy).
