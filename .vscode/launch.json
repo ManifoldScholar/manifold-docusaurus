@@ -6,7 +6,7 @@
     "configurations": [
         {
             "name": "Docs",
-            "command": "yarn start",
+            "command": "pnpm start",
             "request": "launch",
             "type": "node-terminal",
         },

@@ -6,12 +6,12 @@ Prior to 2020, the Manifold team used Jekyll to publish platform documentation. 
 
 ## Installation
 
-To work with the documentation, you'll need to get [a recent version of Node](https://nodejs.org/en/download/) installed. You'll also need to [install the Yarn package manager](https://classic.yarnpkg.com/en/docs/install#mac-stable).
+To work with the documentation, you'll need [Node](https://nodejs.org/en/download/) installed (the version is pinned in `.node-version`). The project uses the [pnpm](https://pnpm.io) package manager; the exact version is pinned in the `packageManager` field of `package.json`. The simplest way to get it is to run `corepack enable` once, which ships with Node 24 and will provide that version automatically. You can also [install pnpm directly](https://pnpm.io/installation).
 
 Make sure node dependencies are present by running the following command from the root of the repository.
 
 ```
-$ yarn install
+$ pnpm install
 ```
 
 ## Local Development
@@ -19,16 +19,16 @@ $ yarn install
 ### Starting Docusaurus
 
 ```
-$ yarn start
+$ pnpm start
 ```
 
 This command starts a local development server and open up a browser window. Most changes are reflected live without having to restart the server.
 
-If your local enviroment does not start as expected and your Terminal reports that it cannot find a module, rerun the installation command from the top directory of your documentation repository: `$ yarn install`.
+If your local enviroment does not start as expected and your Terminal reports that it cannot find a module, rerun the installation command from the top directory of your documentation repository: `$ pnpm install`.
 
 ### Docker
 
-As an alternative to installing Node and Yarn locally, you can run the development server in Docker. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and make sure it is running, then start the site from the root of the repository:
+As an alternative to installing Node and pnpm locally, you can run the development server in Docker. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and make sure it is running, then start the site from the root of the repository:
 
 ```
 $ docker compose up -d
@@ -39,7 +39,7 @@ The site will be available at [http://localhost:3000](http://localhost:3000). Th
 ### Build
 
 ```
-$ yarn build
+$ pnpm build
 ```
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.

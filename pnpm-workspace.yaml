@@ -1,0 +1,8 @@
+# Dependency install scripts pnpm may run. core-js's postinstall only prints
+# a funding message, so it is denied.
+allowBuilds:
+  core-js: false
+
+# Carried over from the former Yarn `resolutions` field.
+overrides:
+  webpackbar: ^7.0.0
