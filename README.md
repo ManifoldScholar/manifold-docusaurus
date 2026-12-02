@@ -46,28 +46,28 @@ This command generates static content into the `build` directory and can be serv
 
 ### Deploy
 
-All commits to the master branch will trigger a deployment to Github
-Pages via a Github Action. It is possible to manually deploy with this
-command:
+Every push to the `main` branch builds the site and deploys it to GitHub
+Pages through the `documentation` GitHub Actions workflow
+(`.github/workflows/documentation.yml`). Pull requests into `main` run the
+same build as a check but do not deploy.
 
-```
-GIT_USER=your-git-user yarn deploy
-```
+To redeploy without pushing a commit, open the workflow in the repository's
+**Actions** tab and choose **Run workflow** on `main`.
 
-The current state of the master branch is always visible at [https://manifoldscholar.github.io/manifold-docusaurus/](https://manifoldscholar.github.io/manifold-docusaurus/)
+The current state of the `main` branch is always visible at [https://manifoldscholar.github.io/manifold-docusaurus/](https://manifoldscholar.github.io/manifold-docusaurus/)
 
 ### Basic CLI Workflow
 
-1. Check your status relative to master: `$ git status`.
+1. Check your status relative to main: `$ git status`.
 2. Create a new branch, using your initials as a prefix followed by a slash and the issue number for the section of documentation you're addressing: `git checkout -b xx/99`.
 3. Stage the file or files you’ve modified: `git add filename.md`.
 4. Commit your changes with a brief but meaningful commit message: `git commit -m "Commit message"`.
 5. Push your commit from your local the remote repo using the name of the branch you created: `git push origin xx/99`.
 6. Navigate your browser to the repo and create a pull request for the branch you just pushed: https://github.com/ManifoldScholar/manifold-docusaurus.
 7. Update your local environment with these commands:
-   - `git checkout master`
+   - `git checkout main`
    - _If_ you made changes to other files you didn’t include with your commit, next run `git stash`. This will stash your changes in a safe space, which you can apply in a moment.
-   - `git fetch && git rebase origin/master`
+   - `git fetch && git rebase origin/main`
    - _If_ you stashed files, you can now reapply those adjustments by running `git stash apply`.
 8. Return to step 1 and begin work on another section.
 
