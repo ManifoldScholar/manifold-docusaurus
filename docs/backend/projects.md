@@ -18,6 +18,26 @@ Users with **Admin**, **Editor**, or **Marketeer** roles can edit any Project in
 
 Each Manifold instance comprises a library of Projects. Those Projects are the principal grouping mechanism in Manifold. They provide a framework to serve scholarly content in a singular reading experience that is thoughtfully curated and intentionally cohesive. Projects are made up of modular Content Blocks that contain Texts and Resources, as well as descriptive media and metadata. Projects can be simple or complex and range from static to iterative expressions.
 
+Projects display as thumbnails in a paginated grid on an instance’s homepage, the All Projects view, as well as in Project Collection views by way of the following paths:
+
+  ``` bash title="Homepage"
+  https://{domain-name}
+  ```
+
+    ``` bash title="All Projects View"
+  https://{domain-name}/projects
+  ```
+
+    ``` bash title="All Project Collections"
+  https://{domain-name}/project-collectinos
+  ```
+
+    ``` bash title="Individual Project Collection Page"
+  https://{domain-name}/project-collectinos/{collection-slug}
+  ```
+
+Projects (as well as portions of Projects) can also be collected and curated within [Reading Groups](../using/reading_groups.md#search-and-add-content).
+
 ## Interface Overview
 
 Within this view, you can create, preview, or delete Projects; add to them Texts and Resources; determine how and for whom they will render; and export them for safe keeping at your institutional repository or preservation agency of your choice.
@@ -182,6 +202,22 @@ For use when wanting to load and edit a Project and its materials before publish
 When a Project is in Draft Mode, users who have permissions to view the Project may annotate, highlight, and even share Texts that are part of the Project. Links shared on social media will only work for those who also have permission to access the Project and are logged in. All annotations, comments, and highlights will persist with the Project's Text when Draft Mode is toggled off.
 
 Determining when drafts are made public falls to the discretion of publishers.
+
+#### Exclude from OAI-PMH
+
+When this toggle is activated, this Project (or Journal Issue) and its associated metadata will not be included in any of the instance’s OAI-PMH sets. This toggle is an opt-out proposition. By default all Project metadata is included in an instance’s OAI-PMH feed.
+
+See the [OAI-PMH Feed section](../administering/oai-pmh.md) for more information about sets and what metadata is distributed with them.
+
+#### Exclude from the Manifold Directory
+
+This toggle, while similar to the one above, is more targeted. When activated, this toggle prevents the Project and associated metadata from being included in Manifold’s Directory feed, which is aggregated alongside content from other Manifold instances at [https://manifoldapp.org/directory](https://manifoldapp.org/directory).
+
+If you engage the toggle above (Exclude from OAI-PMH), there is no reason to also engage this one. The former setting includes the Directory feed in its scope. However, if you want to prevent a specific Project (or Journal Issue) from appearing in the directory, while still having it in the other OAI-PMH feed sets, this toggle is how you achieve that.
+
+This setting is an opt-out proposition. By default, a Project’s metadata is included in the Directory set.
+
+Learn more about the [Directory set](../administering/oai-pmh.md#directory) on our OAI-PMH feed page.
 
 #### Featured
 
@@ -517,11 +553,13 @@ When someone arrives at an access-restricted Project without an entitlement, the
 
 Below the **Configure Access Restrictions** menu are a search bar, a **Create entitlement** button, and a listing of the Project’s entitlements.
 
-The search bar makes it possible to sort through existing and past entitlements. Entitlements can be revoked individually as needed. Each entitlement records also carries a tag to indicate the current status of the permission: Active, Expired, or Expiring Soon.
+The search bar makes it possible to sort through existing and past entitlements. Entitlements can be revoked individually using the delete button, shown as a trashcan button, associated with each listing. Each entitlement records also carries a tag to indicate the current status of the permission: Active, Expired, or Expiring Soon.
 
-The **Create entitlement** button opens up the Grant Entitlements panel from the right where new entitlements are created: An entitlement will be provided to the User or Reading Group selected from the the **Who is the Entitlement For** dropdown. By default an entitlement does not have an expiration date. If one is desired, a date can be saved to the **Expiration** field in YYYY/MM/DD format. The field also accepts human-readable strings (e.g., “in three days,” “in two months,” “in one year”). Entitlements for Reading Groups remain in effect for the individual members of the group for the duration of entitlement and so long as they remain a part of the group.
+Users who have been granted an entitlement to the project through their membership in a [User Group](../backend/user_groups.md) will also appear in the list here, with a tag indicating which group is providing the permission. For users who have secured an entitlement through a User Group, there is no option to remove their entitlement from this view. For those users, the delete button is replaced with an edit button, showing as a pencil, which directs to the detail page for the User Group that granted the entitlement.
 
-Existing entitlements cannot be modified, only deleted. However, Users and Reading Groups can have multiple entitlements. If an entitlement record doesn’t align with current expectations, a new entitlement can be granted with new terms.
+The **Create entitlement** button opens up the Grant Entitlements panel from the right where new entitlements are created: An entitlement will be provided to the User or Reading Group selected from the the **Who is the Entitlement For** dropdown. By default an entitlement does not have an expiration date. If one is desired, an expiration date for the entitlement can be saved to the **Expiration** field in the year-month-day format or by choosing a date from the provided calendar. The field also accepts human-readable strings (e.g., “in three days,” “in two months,” “in one year”). Entitlements for Reading Groups remain in effect for the individual members of the group for the duration of entitlement and so long as they remain a part of the group. When an expiration date is set, the entitlement will expire at midnight of the day entered here, according to the clock of wherever the server is hosted. When the **Expiration** field is left blank, the entitlement is understood to have no term limit.
+
+Existing entitlements cannot be modified, only deleted. However, Users, Reading Groups, and User Groups can have multiple entitlements. If an entitlement record doesn’t align with current expectations, a new entitlement can be granted with new terms.
 
 :::note Securing an Entitlement
 Transactions that warrant an entitlement occur outside of the system: a student signs up for a class, a teacher invites the student to a Reading Group that has an entitlement to a specific Project; a reader purchases access to a Project via a publisher’s website, the publisher manually grants that reader’s account access to that Project.

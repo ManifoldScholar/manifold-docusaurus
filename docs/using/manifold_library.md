@@ -32,7 +32,7 @@ Alternatively, those users who are maintaining an instance can employ [Project C
 
 ### Projects
 
-The **Projects** pages displays, as the name suggests, all of the Projects in an instance in a paginated view. Using the search field and two dropdown filters beside the page heading, readers can search for specific Projects, sort the listings alphabetically by title, date, or limit Projects by [Subject](../administering/configuring/project_subjects.md) or [Featured Status](../backend/projects.md#featured).
+The **Projects** pages displays, as the name suggests, all of the Projects in an instance in a paginated view, depicted by their thumbnails. Using the search field and two dropdown filters beside the page heading, readers can search for specific Projects, sort the listings alphabetically by title, date, or limit Projects by [Subject](../administering/configuring/project_subjects.md) or [Featured Status](../backend/projects.md#featured).
 
 :::tip Share Your View
 Sorting Projects with using dropdowns creates a stable URL that can be shared so others can land on the page with the same results.
@@ -40,7 +40,7 @@ Sorting Projects with using dropdowns creates a stable URL that can be shared so
 
 ### Journals
 
-Like the Projects page, the **Journals** library view displays a paginated listing of all the Journals on the instance. Each listing includes the Journal Title, Background Image, Description, and a listing of the eight issues most recently added to the journal, followed by a link reading “See All Issues”  that takes a user to the Manifold landing page for that Journal.
+Like the Projects page, the **Journals** library view represents every journal on the instance with its thumbnail or logo in a paginated grid view below a search bar and two dropdowns to filter the listings by title, creation or modification date, and subject. See the [Journals section](../backend/journals.md) for more on how these features work individually and in tandem with one another.
 
 :::note I Don’t See a Journals Listing
 The listing for Journals will only appear if there is a Journal in the instance *and* your user credentials allow you to access it. E.g., If you have a Reader role and the instance has a Journal in Draft Mode, the Journals listing will not appear for you.
@@ -66,9 +66,9 @@ In this state, both of these links will resolve to a Reading Group landing page 
 
 ## Library Navigation
 
-For users who have logged into the instance, there appear on every Library and Project landing page, just before the Manifold footer, five navigation links labelled **Projects**, **Journals**, **Project Collections**, **My Starred**, and **My Notes**.
+For users who have logged into the instance, there appear on every Library and Project landing page, just before the Manifold footer, five navigation links labelled **Projects**, **Journals**, **Project Collections**, **My Starred**, and **My Notes**. From the **Journals** view, the navigation links alter slightly, providing a new options for **Journal Issues**.
 
-The first two links—**Projects** and **Journals**—mirror the links of the same names in the main Manifold menu and direct readers to the all Projects and Journals views described above. The behavior of the remaining links works as follows:
+The first two links—**Projects** and **Journals**—mirror the links of the same names in the main Manifold menu and direct readers to the all Projects and Journals views described above. The **Journal Issues** view, available as a navigation option only from the **Journanls** view, allows readers to see every issue of every journal in one, paginated viewe. The behavior of the remaining links works as follows:
 
 ### Project Collections
 
@@ -101,6 +101,24 @@ The magnifying glass icon in the Manifold menu opens a search bar that allows re
 Users can search for specific phrases enclosed in quotation marks to look for exact matches in runs of text (e.g., `"fear is the mind killer"`). It is also possible to combine the quotation-mark operators with negations by appending a minus sign before elements and phrases to be omitted from the results (e.g., `-negate -this keep that` or `-"no to all of this"`). In practice this means it’s possible to search for `"fear is" -"fear itself"` to get results from Frank Herbert’s *Dune* (“fear is the mind killer”) but not Roosevelt’s speech.
 
 Quoting a phrase will still apply stemming, thus Manifold takes into account misspellings, ignores cases, etc. When negations are employed, they follow the NOR paradigm instead of NAND. If a search includes `-apples -bananas`, Manifold will exclude results that mention apples or bananas instead of excluding results that only include both apples and bananas.
+
+Manifold searches use URL parameters, such that granular information about a search is built into the search URL. This makes it possible to share search results simply by sharing the search URL.
+
+URL facets appear at the end of the search URL, following the question mark, the word *facets*, and the equal sign: `?facets=`. Facets correspond to the filters used to tailer your search, represented by the list of seven checkboxes under the search bar:
+
+- Everything
+- Projects
+- Journals
+- Resources
+- Texts
+- Annotations
+- Full Texts
+
+Those filters can work singly or in tandem. In the example below a search was made for *Dracula* with the checkboxes for **Projects** and **Texts** selected, meaning the system is returning results for titles of *public* projects and full text searches of every *public* text on the site.
+
+```html
+https://{domain-name}/search?facets=Project%2CText&keyword=dracula
+```
 
 :::tip Search Not Working?
 Are you searching for something you know is in the system but you’re not getting any results? That’s likely because Projects in Draft status are *not* indexed by Manifold for search. Once the Project is toggled out of Draft, the system will index its content and make it available to be returned in search results (see [Project Properties](../backend/projects.md#draft-mode)).

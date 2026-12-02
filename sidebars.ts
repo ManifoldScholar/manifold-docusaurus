@@ -44,6 +44,7 @@ const sidebars: SidebarsConfig = {
             'administering/configuring/managing_settings',
             'administering/configuring/properties',
             'administering/configuring/theme_settings',
+            'administering/configuring/content_settings',
             'administering/configuring/integration_settings',
             'administering/configuring/ingestion_settings',
             'administering/configuring/project_subjects',
@@ -51,6 +52,7 @@ const sidebars: SidebarsConfig = {
             'administering/configuring/export_targets',
           ]
         },
+          'administering/oai-pmh',
         {
           'Reference': [
             'administering/reference/environment_variables',
@@ -79,10 +81,11 @@ const sidebars: SidebarsConfig = {
           'backend/manifold_editor',
           'backend/resource',
           'backend/resource_collections',
-          'backend/users',
           'backend/makers',
-          'backend/features',
+          'backend/users',
+          'backend/user_groups',
           'backend/pages',
+          'backend/features',
           'backend/entitlements',
           'backend/analytics',
           'backend/metadata',
@@ -111,13 +114,6 @@ const sidebars: SidebarsConfig = {
         'Reading in Manifold': [
           'walkthroughs/visibility',
           'walkthroughs/reader_settings',
-          // 'walkthroughs/annotating',
-          // 'walkthroughs/commenting',
-          // 'walkthroughs/create_rg',
-          // 'walkthroughs/join_rg',
-          // 'walkthroughs/add_rg',
-          // 'walkthroughs/curate_rg',
-          // 'walkthroughs/collecting',
         ]
       },
       {
@@ -127,17 +123,6 @@ const sidebars: SidebarsConfig = {
           'walkthroughs/word_mammoth',
           'walkthroughs/html_setup',
           'walkthroughs/manifest',
-          // 'walkthroughs/adding_collaborators',
-          // 'walkthroughs/adding_text',
-          // 'walkthroughs/adding_authors',
-          // 'walkthroughs/assign_authors',
-          // 'walkthroughs/curate_authors',
-          // 'walkthroughs/adding_resource',
-          // 'walkthroughs/bulkadd_resource',
-          // 'walkthroughs/add_categories',
-          // 'walkthroughs/using_categories',
-          // 'walkthroughs/ordering_contentblocks',
-          // 'walkthroughs/customizing_hero',
         ]
       }
   ],
