@@ -229,7 +229,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           editUrl:
-            "https://github.com/ManifoldScholar/manifold-docusaurus/edit/master",
+            "https://github.com/ManifoldScholar/manifold-docusaurus/edit/main",
           admonitions: {
             keywords: ['location'],
             extendDefaults: true,
@@ -239,7 +239,7 @@ const config: Config = {
           blogTitle: "Blog",
           showReadingTime: true,
           // editUrl:
-          //   "https://github.com/ManifoldScholar/manifold-docusaurus/edit/master",
+          //   "https://github.com/ManifoldScholar/manifold-docusaurus/edit/main",
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
