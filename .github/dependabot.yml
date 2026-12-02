@@ -1,0 +1,32 @@
+version: 2
+
+updates:
+  # JavaScript dependencies (pnpm; the "npm" ecosystem covers pnpm-lock.yaml).
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Wait 3 days after a release before proposing it.
+    cooldown:
+      default-days: 3
+    open-pull-requests-limit: 5
+    groups:
+      # Docusaurus packages must stay on the same version.
+      docusaurus:
+        patterns:
+          - "@docusaurus/*"
+      # Everything else that is not a major bump, in a single PR.
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # Versions of the actions used in .github/workflows.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
