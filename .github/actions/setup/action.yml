@@ -1,0 +1,27 @@
+name: Setup
+description: Install Node and pnpm via mise, then install node packages
+
+runs:
+  using: composite
+  steps:
+    - name: "Install tools via mise"
+      uses: jdx/mise-action@v5
+
+    - name: "Locate pnpm store"
+      id: pnpm-store
+      shell: bash
+      run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+
+    - name: "Restore pnpm store"
+      uses: actions/cache@v6
+      with:
+        path: ${{ steps.pnpm-store.outputs.path }}
+        key: ${{ runner.os }}-pnpm-store-${{ hashFiles('mise.toml') }}-${{ hashFiles('pnpm-lock.yaml') }}
+        restore-keys: |
+          ${{ runner.os }}-pnpm-store-${{ hashFiles('mise.toml') }}-
+
+    - name: "Install node packages"
+      shell: bash
+      env:
+        NODE_ENV: development
+      run: pnpm install --frozen-lockfile

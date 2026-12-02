@@ -6,13 +6,23 @@ Prior to 2020, the Manifold team used Jekyll to publish platform documentation. 
 
 ## Installation
 
-To work with the documentation, you'll need [Node](https://nodejs.org/en/download/) installed (the version is pinned in `.node-version`). The project uses the [pnpm](https://pnpm.io) package manager; the exact version is pinned in the `packageManager` field of `package.json`. The simplest way to get it is to run `corepack enable` once, which ships with Node 24 and will provide that version automatically. You can also [install pnpm directly](https://pnpm.io/installation).
-
-Make sure node dependencies are present by running the following command from the root of the repository.
+The Node and [pnpm](https://pnpm.io) versions are pinned in `mise.toml` and installed with [mise](https://mise.jdx.dev). [Install mise](https://mise.jdx.dev/getting-started.html), then run the following from the root of the repository:
 
 ```
+$ mise trust
+$ mise install
 $ pnpm install
 ```
+
+`mise install` installs the pinned Node and pnpm; `pnpm install` installs the site's dependencies.
+
+### Changing the Node or pnpm version
+
+1. Edit `node_version` or `pnpm_version` in `mise.toml`.
+2. Run `mise install`. A postinstall hook (`mise/tasks/sync-tool-versions`) updates `packageManager` and `engines.node` in `package.json` and the `FROM` line in the `Dockerfile` to match.
+3. Run `pnpm install` (this may update `pnpm-lock.yaml`) and commit everything together.
+
+CI installs the same versions from `mise.toml` through `.github/actions/setup`.
 
 ## Local Development
 
@@ -28,7 +38,7 @@ If your local enviroment does not start as expected and your Terminal reports th
 
 ### Docker
 
-As an alternative to installing Node and pnpm locally, you can run the development server in Docker. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and make sure it is running, then start the site from the root of the repository:
+As an alternative to installing mise, Node and pnpm locally, you can run the development server in Docker. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and make sure it is running, then start the site from the root of the repository:
 
 ```
 $ docker compose up -d
@@ -47,7 +57,7 @@ This command generates static content into the `build` directory and can be serv
 ### Deploy
 
 Every push to the `main` branch builds the site and deploys it to GitHub
-Pages through the `documentation` GitHub Actions workflow
+Pages through the `build and deploy docs site` GitHub Actions workflow
 (`.github/workflows/documentation.yml`). Pull requests into `main` run the
 same build as a check but do not deploy.
 
