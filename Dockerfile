@@ -1,7 +1,8 @@
 # Development image for the Docusaurus site.
-# Node version tracks .node-version; pnpm is provided by Corepack, which reads
-# the version pinned in package.json's "packageManager" field.
-FROM node:24.15.0-alpine
+# pnpm is provided by Corepack, which reads package.json's "packageManager".
+
+# Managed from mise.toml (mise/tasks/sync-tool-versions); do not edit by hand.
+FROM node:24.23.0-alpine
 
 WORKDIR /app
 
