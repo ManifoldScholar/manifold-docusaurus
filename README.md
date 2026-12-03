@@ -54,6 +54,22 @@ $ pnpm build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+### Comparing builds (e.g. for Dependabot PRs)
+
+Pull requests don't get preview deploys. To see what one actually changes in
+the built site, run:
+
+```
+$ scripts/compare-build.sh <pr-number>           # compare against origin/main
+$ scripts/compare-build.sh <pr-number> --serve   # then serve base on :3001, PR on :3002
+```
+
+It builds both versions in temporary git worktrees, so your checkout isn't
+touched. It then reports whether typecheck and the build pass on each side,
+which build warnings appear or disappear, and changes to the compiled CSS and
+to each page's HTML. If nothing changed, the update has no effect on the
+built site. Run `scripts/compare-build.sh --help` for all options.
+
 ### Deploy
 
 Every push to the `main` branch builds the site and deploys it to GitHub
