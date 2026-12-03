@@ -371,7 +371,7 @@ To learn more about when transcripts are needed and how best to go about prepari
 Transcripts are made available to frontend readers on the landing page for the Resource via a button labeled **Transcript** that appears to the right of the media. When the button is selected the transcript file can be downloaded to the reader’s local device. Transcripts do not display natively in Manifold.
 
 :::important What about Timed or Closed Captions?
-It is also possible to associate Captions and Subtitles tracks with Video (and soon Audio) resources in Manifold. See the [Tracks section](../backend/resource.md#tracks) below to learn more.
+It is also possible to associate Captions and Subtitles tracks with Video (and soon Audio) resources in Manifold. See the [Tracks Sidebar section](../backend/resource.md#tracks-sidebar) below to learn more.
 
 Timed tracks differ from transcripts in that they play in time with the media, where transcripts are time-independent. 
 :::
@@ -431,7 +431,7 @@ This sidebar menu only appears for Image, Video, Audio, and Interactive Resource
 
 Specific to the Image Resource, files loaded to this field are expected to be a higher-resolution alternative/equivalent to the primary Image Resource.
 
-Manifold does not display the High Resolution Image in the application; instead, the hi-res file supplants the display version when provided as a download (see **Allow Download?** in [Properties](../backend/resource.md#properties)).
+Manifold does not display the High Resolution Image in the application; instead, the hi-res file supplants the display version when provided as a download (see **Allow Download?** in [Properties Sidebar](../backend/resource.md#properties-sidebar)).
 
 <Spec
   title="High Resolution Image Attributes"

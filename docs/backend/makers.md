@@ -60,7 +60,7 @@ Due to spacing concerns, only the first three Maker records designated with an A
 In a similar vein, avatar’s associated with Maker records will appear in Hero blocks only when there are no more than two Makers with Author roles associated with either the Project or Journal Issue.
 
 :::note Maker Records in Citations
-Maker records associated with Texts are also incorporated into the Text’s metadata and are required by the system to create citations through the **Share** feature in the reading interface (see [Citations](../using/reading_manifold.md#your-notes)).
+Maker records associated with Texts are also incorporated into the Text’s metadata and are required by the system to create citations through the **Share** feature in the reading interface (see [Sharing and Citing Texts](../using/reading_manifold.md#sharing-and-citing-texts)).
 :::
 
 :::tip Designating Users as Authors

@@ -24,4 +24,4 @@ All of these settings can be accessed and modified later by again clicking the u
 
 ## Next Steps
 
-Now that you have an account you may want to configure your [Notification Settings](../walkthroughs/notifications.md), [Annotate a Text](../walkthroughs/annotating.md), or [Join a Reading Group](../walkthroughs/join_rg.md).
+Now that you have an account you may want to configure your [Notification Settings](../walkthroughs/notifications.md), [Annotate a Text](../using/reading_manifold.md#annotations-and-comments), or [Join a Reading Group](../using/reading_groups.md#join-a-reading-group).

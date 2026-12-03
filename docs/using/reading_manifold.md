@@ -274,5 +274,5 @@ Additionally, in the backend, flags appear to administrators with the usernames 
 If the **Cancel** button is selected in the modal, the users is returned back to the annotation view they were previously viewing.
 
 :::note Resolving Flags
-Administrators can resolve flags in both front- and backend views. See the [Managing Annotations and Comments section](../administering/annoComments_be.md#resolving-flags) for more.
+Administrators can resolve flags in both front- and backend views. See the [Resolving Flags section](../administering/resolvingFlags.md) for more.
 :::

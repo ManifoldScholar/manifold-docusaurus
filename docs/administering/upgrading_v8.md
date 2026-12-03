@@ -28,7 +28,7 @@ Follow the upgrade instructions that correspond to the type of Manifold installa
 
 ### For a Package install
 
-To upgrade to a newer Manifold Omnibus package, begin by downloading and installing the package to your server. To do this, follow steps #1 and #2 of the  [package install instructions](/manifold-docusaurus/docs/administering/installation_v8#package-install) for your operating system.
+To upgrade to a newer Manifold Omnibus package, begin by downloading and installing the package to your server.
 
 :::tip
 To determine what version is installed, run this command on the host:

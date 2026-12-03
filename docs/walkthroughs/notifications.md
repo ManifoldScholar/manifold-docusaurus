@@ -25,7 +25,7 @@ The Notification Settings view is split into two sections, Project Activity and 
 The options in this section correspond to those Projects you have added to **My Collection**.
 
 :::tip
-See [Collecting Content](../walkthroughs/collecting.md) for more about the process of adding content to your Collection and Reading Groups.
+See [Collecting Content](../using/collecting.md) for more about the process of adding content to your Collection and Reading Groups.
 :::
 
 For those projects you have made part of **My Collection**, you can select to be notified daily or weekly (or never) about new Texts, Resources, or Resource Collections that have been added to those projects.
