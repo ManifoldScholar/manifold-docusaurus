@@ -38,7 +38,7 @@
     "@docusaurus/types": "^3.10.0",
     "@types/prop-types": "^15.7.13",
     "postcss": "8.5.10",
-    "postcss-import": "16.1.1",
+    "postcss-import": "17.0.1",
     "postcss-mixins": "12.1.2",
     "postcss-nested": "7.0.2",
     "typescript": "~5.8.0"
