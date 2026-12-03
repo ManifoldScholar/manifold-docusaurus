@@ -1,4 +1,4 @@
-import { useThemeConfig } from "@docusaurus/theme-common";
+import useSiteThemeConfig from "@site/src/helpers/useSiteThemeConfig";
 import Logo from "../../svgs/Logo";
 import styles from "./HomeLink.module.css";
 
@@ -8,7 +8,7 @@ type Props = {
 }
 
 export default function HomeLink({ hoverColor, color }: Props) {
-  const { manifoldLogoLink } = useThemeConfig();
+  const { manifoldLogoLink } = useSiteThemeConfig();
 
   return (
     <a href={manifoldLogoLink} className={styles.link} style={{

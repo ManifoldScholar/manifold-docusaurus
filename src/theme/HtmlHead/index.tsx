@@ -1,12 +1,12 @@
 import React from "react";
 import Head from "@docusaurus/Head";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { useThemeConfig } from "@docusaurus/theme-common";
+import useSiteThemeConfig from "@site/src/helpers/useSiteThemeConfig";
 
 const THEME_COLOR = "#52E3AC";
 
 const HtmlHead = () => {
-  const { metaData } = useThemeConfig();
+  const { metaData } = useSiteThemeConfig();
   const { ogImage, ogImageAlt } = metaData;
 
   return (

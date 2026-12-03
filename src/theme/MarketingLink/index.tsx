@@ -1,9 +1,9 @@
 import React from "react";
-import { useThemeConfig } from "@docusaurus/theme-common";
+import useSiteThemeConfig from "@site/src/helpers/useSiteThemeConfig";
 
 
 export default ({ children, path, ...attributes }) => {
-  const { manifoldLogoLink } = useThemeConfig();
+  const { manifoldLogoLink } = useSiteThemeConfig();
   
   const adjustedPath = `${manifoldLogoLink}${path}`;
 
