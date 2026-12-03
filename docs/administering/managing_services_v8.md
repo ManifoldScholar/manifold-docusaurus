@@ -14,7 +14,7 @@ Services are managed differently depending on how Manifold was installed. Be sur
 
 ## For Package Installs
 
-In the context of a [package install](./installation_v8#package-install), services are managed using the `manifold-ctl` command line tool. This tool must be executed as root or usng `sudo`.
+In the context of a package install, services are managed using the `manifold-ctl` command line tool. This tool must be executed as root or usng `sudo`.
 
 Use the `manifold-ctl status` command to see the state of each service:
 

@@ -13,12 +13,12 @@ Each project has its own landing page, made up of the Content Blocks described l
 By default—and design—Manifold Projects are agnostic about the kinds of content they contain. Projects are meant to be modular and adaptable through the creative use of Content Blocks. For content that is serial in nature and requires more specialized structures, it is possible for backend users to transform the shape of a Project into a Journal Issue. See the [Journals section](../backend/journals.md) to learn more.
 
 :::note
-If you are a backend user, instructions on how to manage content blocks are detailed primarily in the [Layout](../backend/projects.md#layout) section, though the [General](../backend/projects.md#general) section will also be of use.
+If you are a backend user, instructions on how to manage content blocks are detailed primarily in the [Layout](../backend/projects.md#layout) section, though the [Properties](../backend/projects.md#properties) section will also be of use.
 :::
 
 ### Hero Block
 
-The Hero block is meant to orient the reader to what the Project is about and how to engage with it. Beyond providing a space for display elements such as the Project’s [title](../backend/projects.md#title-and-subtitle), [description](../backend/projects.md#description--images), and [attributions](../backend/projects.md#people), it can also be used to connect to related engagements in the [social media](../backend/projects.md#social-links) sphere, suggest [points of entry](../backend/projects.md#calls-to-action) to specific elements of the Project, as well as provide related downloadable materials.
+The Hero block is meant to orient the reader to what the Project is about and how to engage with it. Beyond providing a space for display elements such as the Project’s [title](../backend/projects.md#title-and-subtitle), [description](../backend/projects.md#description--images), and [attributions](../backend/projects.md#people), it can also be used to suggest [points of entry](../backend/projects.md#calls-to-action) to specific elements of the Project, as well as provide related downloadable materials.
 
 ### Markdown Block
 
@@ -59,7 +59,7 @@ Resource Collections each have their own landing page, where any description for
 Like individual Resources, beneath the **Annotations** heading, readers can see a list of where the Resource Collection (as a whole) has been placed in a text associated with the Project.
 
 :::note
-For details on how to place a Resource or Resource Collection in a Text, see the [Reading Manifold](../using/reading_manifold.md#resources) section.
+For details on how to place a Resource or Resource Collection in a Text, see the [Reading Manifold](../using/reading_manifold.md#placing-resources) section.
 :::
 
 ## Texts

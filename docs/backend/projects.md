@@ -46,7 +46,7 @@ The Project details page is made up of three parts: a header up top, a sidebar f
 
 The Project header displays the title and subtitle of the Project along with options to **Preview** or **Delete** it. When you drill down into the records for individual Texts or Resources contained within the Project, the Header will add a link to return to this view and provide additional options specific to the context of your work (see [Texts](../backend/texts.md) and [Resources](../backend/resource.md)).
 
-The Sidebar Menu groups into categories all the various Project options available to you from the Manifold Backend. As you navigate through this menu, different fields and controls will display in the Editing Pane that are all considered fully in the [Editing a Project](../backend/projects.md#editing-a-project) section below.
+The Sidebar Menu groups into categories all the various Project options available to you from the Manifold Backend. As you navigate through this menu, different fields and controls will display in the Editing Pane that are all considered fully in the sections below, beginning with [Properties](../backend/projects.md#properties).
 
 As you drill down into individual Text and Resource records, the Sidebar menu will adapt, providing new options suitable to the context of your work.
 
@@ -221,7 +221,7 @@ Learn more about the [Directory set](../administering/oai-pmh.md#directory) on o
 
 #### Featured
 
-Featured Projects are included in the [Following](../using/manifold_library.md#following) view as a means to showcase new Projects to readers who may not otherwise see them.  Only four Projects display in this section at a time. If more than four Projects are toggled to be featured, only the four most recent will show. By default, new Projects are *not* set to be featured.
+Readers can limit the listings on the [Projects](../using/manifold_library.md#projects) page to Featured Projects using the **Featured Projects** filter, which makes featuring a way to showcase Projects to readers who may not otherwise see them. By default, new Projects are *not* set to be featured.
 
 The Featured Project toggle also serves as as filter for [Project Collections](../backend/project_collections.md).
 
@@ -611,7 +611,7 @@ For detailed definitions of each metadata field, see the [Metadata reference sec
 
 Project Metadata entered in this view is included in the BagIt archive when a Project is exported. See the [Exports](../backend/projects.md#exports) section for more about how to export content for digital preservation.
 
-Metadata can also be associated with individual Texts or Resources. See the [Texts](../backend/texts.md#metadata) and [Resources](../backend/resource.md#metadata) sections to better understand how metadata works for those elements.
+Metadata can also be associated with individual Texts or Resources. See the [Texts](../backend/texts.md#metadata) and [Resources](../backend/resource.md#metadata-sidebar) sections to better understand how metadata works for those elements.
 
 ## Exports
 

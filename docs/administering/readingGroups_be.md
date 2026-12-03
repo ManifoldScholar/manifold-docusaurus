@@ -127,7 +127,7 @@ If you opt to remove a group member, know that you are only severing their relat
 
 Likewise, annotations and comments are not affected by removing a group member. Annotations or comments left by a user who is removed from the group will continue to persist in the group unless those annotations or comments are specifically removed.
 
-Users who saved annotations to a group that they have since been removed from will also still have access to their annotations. They will continue to appear for them in the Manifold Reader and be listed in their [Notepad menu dropdown](../using/reading_manifold.md#notepad).
+Users who saved annotations to a group that they have since been removed from will also still have access to their annotations. They will continue to appear for them in the Manifold Reader and be listed in their [Notes menu](../using/reading_manifold.md#notes).
 
 That said, users who have been removed from a group will no longer have access to any comments—that is, responses to annotations or other comments—they left within the confines of that group. Those comments will only be available to current members of the group.
 

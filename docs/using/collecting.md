@@ -14,7 +14,7 @@ By default, every user has one default group associated with their account: **My
 
 When you select the Star toggle—an action we refer to as “starring”—a modal will appear listing all the collections associated with you account, each with its own Star toggle beside it. From there you can select one or more groups you want to add that particular content to. When you do so, the corresponding toggle will transition to a selected state and appear blue. If you select it again, you will remove the content from that group and the toggle will revert to its original unchecked state.
 
-To learn more about how to access and engage with Starred content, see the [My Starred](../using/manifold_library.md#my-starred) and [Reading Groups](../using/reading_groups.md#search--add-content) sections.
+To learn more about how to access and engage with Starred content, see the [My Starred](../using/manifold_library.md#my-starred) and [Reading Groups](../using/reading_groups.md#search-and-add-content) sections.
 
 Star toggles appear in the following spaces throughout the interface:
 
