@@ -5,7 +5,7 @@ export { default as HamburgerMenu } from "./HamburgerMenu";
 export { default as Email } from "./Email";
 export { default as Github } from "./Github";
 export { default as Slack } from "./Slack";
-export { default as Twitter } from "./Twitter";
+export { default as Bluesky } from "./Bluesky";
 // Other icons
 export { default as Arrow } from "./Arrow";
 export { default as ChevronArrow } from "./ChevronArrow";

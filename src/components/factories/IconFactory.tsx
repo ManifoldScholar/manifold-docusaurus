@@ -6,7 +6,7 @@ const ICON_MAP = {
   arrow: Icons.Arrow,
   chevronArrow: Icons.ChevronArrow,
   prevNextArrow: Icons.PrevNextArrow,
-  twitter: Icons.Twitter,
+  bluesky: Icons.Bluesky,
   email: Icons.Email,
   slack: Icons.Slack,
   github: Icons.Github,

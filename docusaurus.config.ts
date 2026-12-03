@@ -161,24 +161,24 @@ const config: Config = {
           title: "Contact",
           items: [
             {
-              label: "Email",
-              href: "mailto:office@castironcoding.com",
-              icon: "email",
-            },
-            {
-              label: "Github",
-              to: "https://github.com/ManifoldScholar",
-              icon: "github",
+              label: "Bluesky",
+              href: "https://bsky.app/profile/manifoldscholar.bsky.social",
+              icon: "bluesky",
             },
             {
               label: "Slack",
-              href: "https://slack.com/",
+              href: "https://join.slack.com/t/manifold-community/shared_invite/zt-3u7lmti9w-AsT2O4XCoraN~3xvZ7PG7Q",
               icon: "slack",
             },
             {
-              label: "Twitter",
-              href: "https://twitter.com/manifoldscholar",
-              icon: "twitter",
+              label: "Github",
+              href: "https://github.com/ManifoldScholar",
+              icon: "github",
+            },
+            {
+              label: "Email",
+              href: "mailto:contact@manifoldapp.org",
+              icon: "email",
             },
           ],
         },
