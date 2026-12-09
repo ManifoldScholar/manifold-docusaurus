@@ -12,9 +12,13 @@ On this page, you can learn more about how the Manifold team works to meet these
 
 ## VPAT
 
-This Voluntary Product Accessibility Template (VPAT) report evalutes the Manifold instance homepage, project page, and reading interfaces for conformance with WCAG 2.2 at the A and AA levels, for Section 508 Standards, and for Accessibility requirements for ICT products and services.
+We have prepared two Voluntary Product Accessibility Template (VPAT) reports which evaluate the Manifold product for conformance with WCAG 2.2 at the A and AA levels, for Section 508 Standards, and for Accessibility requirements for ICT products and services.
 
-[Download the Manifold VPAT](/downloads/Manifold%202026%20Manual%20Audit%20Accessibility%20Conformance%20Report.pdf).
+[The first VPAT](/downloads/Manifold%202026%20Manual%20Audit%20Accessibility%20Conformance%20Report.pdf) evaluates the Manifold instance homepage, project page, and reading interfaces (public, reader-facing interfaces).
+
+[The second VPAT](/downloads/Manifold%202026%20VPAT%20%5Badmin%20interfaces%5D.pdf) evaluates the Manifold administrative interfaces (the parts of the platform that are used by logged in users to create projects and texts, or administer a Manifold instance).
+
+These reports are current as of the v10 release of Manifold.
 
 ## Strategies
 
