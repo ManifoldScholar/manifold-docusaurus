@@ -189,8 +189,8 @@ importers:
   .:
     dependencies:
       '@castiron/style-mixins':
-        specifier: ^2.0.0
-        version: 2.0.0
+        specifier: ^2.0.1
+        version: 2.0.1
       '@docusaurus/core':
         specifier: ^3.10.2
         version: 3.10.2(@mdx-js/react@3.1.1(@types/react@18.3.11)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@5.8.3)
@@ -915,8 +915,8 @@ packages:
     resolution: {integrity: sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==}
     engines: {node: '>=6.9.0'}
 
-  '@castiron/style-mixins@2.0.0':
-    resolution: {integrity: sha512-o5Xv93AfQtN/MjOWyzfkqTkoIhAFOBcCABXD9aEUA8VcYTeQyz5GkCu/ULtbMUDDoV7cbXmqDalG2azEq6c/aA==}
+  '@castiron/style-mixins@2.0.1':
+    resolution: {integrity: sha512-DD7EJEjEb1hHfMLL3JV28ZeWw638k+oO0Pk1W9T/kglNxEqjR2BjKFrpo0o8D30xHcTwHra3y2YAj4NNQs9PNA==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -6209,7 +6209,7 @@ snapshots:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
 
-  '@castiron/style-mixins@2.0.0': {}
+  '@castiron/style-mixins@2.0.1': {}
 
   '@colors/colors@1.5.0':
     optional: true
