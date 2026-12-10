@@ -19,7 +19,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@castiron/style-mixins": "^2.0.0",
+    "@castiron/style-mixins": "^2.0.1",
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/plugin-content-blog": "^3.10.2",
     "@docusaurus/plugin-content-docs": "^3.10.2",
