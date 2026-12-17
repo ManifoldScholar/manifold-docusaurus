@@ -19,7 +19,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@castiron/style-mixins": "^2.0.0",
+    "@castiron/style-mixins": "^2.0.1",
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/plugin-content-blog": "^3.10.2",
     "@docusaurus/plugin-content-docs": "^3.10.2",
@@ -38,7 +38,7 @@
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "@types/prop-types": "^15.7.15",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "postcss-import": "17.0.1",
     "postcss-mixins": "12.1.2",
     "postcss-nested": "9.0.1",
