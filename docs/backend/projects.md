@@ -432,6 +432,8 @@ The **Visibility** field in the Download configuration drawer allows you to dete
 
 The Markdown Block is so named because it accepts Markdown-formatted input. As such, it is also quite versatile. Remotely hosted images, audio, and video can be referenced and rendered in the Block using standard HTML embed codes. Likewise, different attributes can be defined with inline, internal, or external stylesheets. 
 
+Use the optional **Admin title** field to tell Markdown Blocks apart. The title, of up to 100 characters, appears beside the block in the project’s **Layout** view, so you can find and reorder blocks without opening each one. Readers never see it.
+
 In the **Style** section, users can select how the block renders: the **Normal** and **Shaded** radio buttons determine if the Block has a white and gray background, respectively.
 
 ### Metadata Block

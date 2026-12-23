@@ -23,7 +23,7 @@ Whatever edits or alterations you make to a text in the Manifold backend are inc
 
 The Manifold Editor is a modal window that includes one field, two sets of paired buttons to adjust viewing options, a text-editing pane, and four buttons to save or close out of your work. They are arranged in the following order from top to bottom:
 
-- The **Close** button appears in the upper right of the screen and can be used to exit the Editor. If changes have been made to the text section, the system will first present a warning, asking the user to confirm they wish to proceed without first saving changes. The **Close** button alone does not save any changes. If a user closes the Editor without first saving their changes, those changes will be lost.
+- The **Close** button appears in the upper right of the screen and can be used to exit the Editor. If changes have been made to the text section, the system will first present a warning, asking the user to confirm they wish to proceed without first saving changes. The **Close** button alone does not publish any changes. Text you haven’t saved is kept as a [draft](#autosave), but changes to the section’s name are lost.
 - The **Section Name** field is the name of the text section that displays in list and analytics views in the backend, as well as in the Reader’s title bar and in navigation links at the bottom of the Reader on the frontend. Changing the name of a text section here does ***not*** change its name in the Reader’s **Contents** dropdown or in a **Table of Contents** content block. See the [Table of Contents section](../backend/texts.md#table-of-contents) for more about changing the name of a text section in those spaces.
 - Labeled **HTML Editor** and **Rich Text Editor**, these paired buttons switch the editor view between its two modes. By default the editor loads as a Rich Text Editor. In that configuration, the content of the text section displays with a WYSIWYG toolbar and the content in the editor renders according to any associated stylesheets listed in the Text’s [Styles sidebar](../backend/texts.md#styles). Alternatively, the **HTML Editor** button changes the editor view away from a rich-text experience to a plain-text code editor that reveals the section’s underlying HTML, which is the truest and most complete view of the content. In certain circumstances, content can only be edited in the HTML Editor. When this occurs a message will display in the Rich Text Editor encouraging you to switch to HTML mode to edit the content in question. Changes in one mode do not need to be saved before toggling to the other mode to view them; however, we strongly recommend saving often.
 - By default the Editor displays in a dark theme to match the general aspect of the Manifold backend. The paired buttons labeled **Dark** and **Light** serve as a way for you to switch the editor between the default dark them and a light theme that shows dark text against a light background.
@@ -42,7 +42,7 @@ The Manifold Editor is a modal window that includes one field, two sets of paire
 
     When the editor is in HTML mode, the Editing Pane displays all the section content in plain text. Whether the section was ingested from a source file (EPUB, Word or Google Document, e.g.) or authored in Manifold, it is stored in Manifold as HTML. That HTML is what is displayed and accessible for editing in this configuration. Likewise, adjustments made in the Rich Text mode appear here, translated into HTML. Because HTML is more feature rich than what is possible in the Rich Text view, you can add additional nuance to their content in this space, whether that be adding `id`s to elements or using different sorts of structures, like a definition list.
 
-- The last elements in this view are three buttons: **Save**, **Save and Close**, and **Cancel**. The Save button saves your work and keeps the Editor open. Save and Close also saves your work but then closes the Editor, returning you to the **Sections** sidebar view, and **Cancel** clears any edits you made to the text section and then likewise closes the editor (after a prompt confirming your choice), returning you to the **Sections** sidebar view.
+- The last elements in this view are four buttons: **Save**, **Save and Close**, **Cancel**, and [**Version History**](#version-history). The Save button saves your work and keeps the Editor open. Save and Close also saves your work but then closes the Editor, returning you to the **Sections** sidebar view, and **Cancel** closes the editor without publishing your edits (after a prompt confirming your choice), returning you to the **Sections** sidebar view. Text you haven’t saved is kept as a [draft](#autosave).
 
 ## Manifold Editor Fundamentals
 
@@ -54,8 +54,56 @@ This nesting is essential to understanding how things in the Editor work, and, w
 
 On first read through this likely feels overwhelming. The following paragraphs in this section will provide additional context and expound on these concepts with practical examples to help dispel any confusion. Much of what you will see and work with in the Editor is going to seem familiar, and the functionality will likewise be very similar to how other rich text editors work. The things that are less familiar are those that allow you to create richer, more involved publications than you will be able to on most other systems. That functionality comes at the cost of a slightly more robust learning curve, but we believe it is very much worth the trade off.
 
-:::danger The Manifold Editor does NOT autosave your work!
-Before we move on, there is one point that we cannot stress enough: the Manifold Editor does not have an autosave function. If you close your browser or navigate away from the Editor without first saving your work, that work **will** be lost. There are no settings to toggle on for Manifold to save your work in progress. That functionality is simply not there. If your work is lost, it’s lost for good. Save often, and work carefully!
+## Saving Your Work
+
+### Autosave
+
+The Editor saves a draft of your text as you work. **Readers don’t see a draft.** They see your changes once you select **Save** or **Save and Close**.
+
+A draft is saved:
+
+- When you pause typing for two seconds
+- Every 15 seconds while you keep typing
+
+The line beneath the buttons shows where your text is:
+
+| Status | What it means |
+| :----- | :------------ |
+| **Unsaved changes** | You’ve made changes since the last draft was saved. |
+| **Saving…** | Manifold is saving a draft. |
+| **Saved as a draft** | Manifold has your text. You can close the Editor and carry on later, from any computer. |
+| **Can’t reach Manifold** | You’re offline, or Manifold isn’t responding. Your text is kept in this browser, and is sent when the connection returns. |
+| **Your changes aren’t saved** | Manifold can’t be reached, and the browser has no room to keep your text. Keep the page open, or copy your text elsewhere. |
+
+If the Editor closes before you save, open the section again. Your text will be there, with the date it was last changed. Select **Save** to publish it, or **Discard it** to go back to the text that readers see.
+
+If someone else has saved the section since you started your draft, the Editor tells you. Saving your draft replaces their changes, though their text stays in the [Version History](#version-history).
+
+#### What Autosave Doesn’t Cover
+
+- **The section’s name, slug, and other properties.** Only the text is saved as a draft.
+- **Text kept in a browser while you’re offline** is available only in that browser, on that computer, until it reconnects with the Editor open. Clearing the browser’s data deletes it. On a shared computer, wait for **Saved as a draft** before you leave.
+- **Two tabs at once.** You have one draft for each section, so if you edit the same section in two tabs, the last change wins. Different people have separate drafts, and can’t see each other’s.
+
+### Version History
+
+Manifold keeps earlier versions of each section’s text, so you can recover from an accidental deletion. Select **Version History** at the bottom of the Editor to see them, with the date, the person who saved each one, and how many words it has. A sudden drop in the number of words is a good sign of where text was lost.
+
+Select **Restore** beside a version to bring it back exactly as it was saved. **Readers see the restored text right away.** The text it replaces stays in the list, including anything you hadn’t saved, so you can undo a restore the same way.
+
+There are two kinds of versions:
+
+- **Saved** versions are kept each time a section’s text changes: when it’s saved in the Editor, reingested, or restored.
+- **Unsaved text from the editor** is kept when a draft is discarded or replaced, or when ten or more words disappear from it at once.
+
+Manifold keeps the 25 most recent versions of each kind for every section. Administrators can change the number with the [`TEXT_VERSIONS_KEPT`](../administering/reference/environment_variables.mdx) environment variable.
+
+:::caution Deleting a section deletes its versions
+Version History recovers text within a section. If you delete the section itself, its versions go with it.
+:::
+
+:::note Sections from before Version History
+For a section that was last saved before Manifold had this feature, the list is empty until its text next changes. The text it had before that change is kept too.
 :::
 
 ## Rich Text Editor Mode
